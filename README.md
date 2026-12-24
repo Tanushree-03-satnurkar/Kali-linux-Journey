@@ -1,2 +1,0 @@
-VAPT Journey 
-
